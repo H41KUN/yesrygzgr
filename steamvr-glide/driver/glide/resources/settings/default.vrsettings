@@ -1,0 +1,10 @@
+{
+  "driver_glide": {
+    "speed": 2.0,
+    "speed_step": 0.25,
+    "deadzone": 0.2,
+    "hand": "right",
+    "strafe": true,
+    "swallow_stick": false
+  }
+}
